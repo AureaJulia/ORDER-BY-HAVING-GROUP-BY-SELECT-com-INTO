@@ -1,0 +1,4 @@
+SELECT *
+INTO DetalhesGrandes
+FROM OrderDetails
+WHERE Quantity > 50;
